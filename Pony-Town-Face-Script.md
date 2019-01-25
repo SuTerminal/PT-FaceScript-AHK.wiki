@@ -66,4 +66,4 @@ F8 = /-3-
 F11 = Suspend 
 F12 = Reload
 
-ESC : Exit
+Ctrl + ESC : Exit
